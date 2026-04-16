@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Math Conversion Quiz</title>
+    <link rel="stylesheet" href="css/conversion_quiz.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Decimal Feet Conversions</h1>
+    <button onclick="generateQuestion()">Generate Question</button>
+    
+    <div id="quiz-area" style="display:none;">
+        <div class="question-box">
+            <h3 id="question-text"></h3>
+        </div>
+        
+        <div class="input-area" id="main-input-area">
+        </div>
+
+        <button onclick="checkMainAnswer()">Check Answer</button>
+        <div id="main-feedback"></div>
+    </div>
+
+    <div class="breakdown-container" id="breakdown-container">
+        <h2>Step-by-Step Breakdown</h2>
+        <div id="breakdown-steps"></div>
+    </div>
+    
+    <script src="js/conversion_quiz.js"></script>
+</div>
+
+</body>
+</html>
