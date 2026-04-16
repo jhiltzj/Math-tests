@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #0056b3;
+}
+button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover {
+    background-color: #004494;
+}
+.question-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-left: 5px solid #0056b3;
+    background-color: #eef5fa;
+    border-radius: 4px;
+}
+.input-area {
+    margin-top: 20px;
+}
+input[type="number"], input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100px;
+    margin-right: 5px;
+    margin-bottom: 10px;
+}
+.fraction-input {
+    width: 80px !important;
+}
+#main-feedback {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.correct { color: #28a745; }
+.incorrect { color: #dc3545; }
+.note {
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+    font-weight: normal;
+}
+.breakdown-container {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px dashed #ccc;
+    display: none;
+}
+.step {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.step label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.step-feedback {
+    margin-left: 15px;
+    font-weight: bold;
+}
